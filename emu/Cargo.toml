@@ -1,11 +1,11 @@
 [workspace]
 resolver = "2"
 members = [
-    "icicle-cpu",
-    "icicle-jit",
-    "icicle-linux",
-    "icicle-mem",
-    "icicle-vm",
+    "cpu",
+    "jit",
+    "linux",
+    "mem",
+    "vm",
 ]
 
 [workspace.dependencies]

@@ -7,7 +7,7 @@ edition = "2021"
 doctest = false
 
 [dependencies]
-icicle-cpu = { path = "../icicle-cpu" }
+icicle-cpu = { path = "../cpu" }
 sleigh-runtime = { workspace = true }
 object = { workspace = true }
 tracing = { workspace = true }

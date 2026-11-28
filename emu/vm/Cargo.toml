@@ -4,9 +4,9 @@ version = "0.3.0"
 edition = "2024"
 
 [dependencies]
-icicle-cpu = { path = "../icicle-cpu" }
-icicle-linux = { path = "../icicle-linux" }
-icicle-jit = { path = "../icicle-jit" }
+icicle-cpu = { path = "../cpu" }
+icicle-linux = { path = "../linux" }
+icicle-jit = { path = "../jit" }
 anyhow = { workspace = true }
 pcode = { workspace = true }
 sleigh-runtime = { workspace = true }

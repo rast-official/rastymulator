@@ -23,10 +23,10 @@ Needs Rust stable and the MSVC build tools (Windows x64).
 
 ```sh
 cd winemu
-CARGO_TARGET_DIR=../icicle-emu/target cargo +stable build --release
+CARGO_TARGET_DIR=../emu/target cargo +stable build --release
 ```
 
-Output: `icicle-emu/target/release/winemu.exe`.
+Output: `emu/target/release/winemu.exe`.
 
 ## Layout
 
@@ -34,11 +34,11 @@ Output: `icicle-emu/target/release/winemu.exe`.
 |---|---|
 | `winemu/` | Windows layer: PE loader, SEH, API handlers, fake network, report |
 | `xbt/` | Sandboxed x86-to-x86 binary translator (default CPU backend) |
-| `icicle-emu/` | Fork of [icicle-emu](https://github.com/icicle-emu/icicle-emu) (the crates winemu uses), `--cpu icicle` backend |
+| `emu/` | Fork of [icicle-emu](https://github.com/icicle-emu/icicle-emu) (the crates winemu uses), `--cpu icicle` backend |
 | `ghidra/` | x86 SLEIGH specs from [Ghidra](https://github.com/NationalSecurityAgency/ghidra), embedded at build time |
 | `release/` | Prebuilt `winemu.exe` |
 
 ## Licences
 
-icicle-emu: MIT or Apache-2.0 (`icicle-emu/LICENCE-*`). Ghidra specs: Apache-2.0 (`ghidra/LICENSE`, `ghidra/NOTICE`).
+icicle-emu: MIT or Apache-2.0 (`emu/LICENCE-*`). Ghidra specs: Apache-2.0 (`ghidra/LICENSE`, `ghidra/NOTICE`).
 `vcruntime140.dll` is the Microsoft Visual C++ redistributable.

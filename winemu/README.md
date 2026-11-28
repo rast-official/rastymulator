@@ -9,10 +9,10 @@ natively.
 
 ```sh
 cd winemu
-CARGO_TARGET_DIR=../icicle-emu/target cargo +stable build --release
+CARGO_TARGET_DIR=../emu/target cargo +stable build --release
 ```
 
-The binary is `../icicle-emu/target/release/winemu.exe`. The build fails with "Access is denied"
+The binary is `../emu/target/release/winemu.exe`. The build fails with "Access is denied"
 while a winemu run is still in progress.
 
 ## Run
@@ -63,7 +63,7 @@ Ctrl-C once stops the run and still writes the report. A progress line prints ev
     re-emitted; all memory accesses are forced into a 4 GiB sandbox. 300-1500 MIPS. Far transfers
     (32/64-bit mode switches), legacy 32-bit instructions and AVX2 gathers run in xbt's own
     instruction emulator; there is no fallback to icicle. Design: `../xbt/DESIGN.md`.
-  - `icicle` (`../icicle-emu`): SLEIGH/p-code JIT, 30-60 MIPS. Slower, but the sample's code never
+  - `icicle` (`../emu`): SLEIGH/p-code JIT, 30-60 MIPS. Slower, but the sample's code never
     runs on the host CPU at all.
   - 32-bit samples run as a WOW64-style process on either backend: CS 0x23 (compatibility mode;
     far transfers to 0x33 run 64-bit code), TEB32 at `fs`, TEB64 at `gs`, 32-bit and 64-bit
