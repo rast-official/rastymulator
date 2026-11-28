@@ -4,6 +4,9 @@ Windows x86 / x64 user-mode emulator for malware analysis. It runs a sample on a
 with a fake Windows and a fake internet, then reports what the sample tried to contact (C2 hosts,
 URLs, webhooks), what it dropped and what it touched. The sample never runs natively.
 
+A heavy fork of [icicle-emu](https://github.com/icicle-emu/icicle-emu): its CPU crates (`emu/`)
+plus a Windows layer (`winemu/`) and a sandboxed x86-to-x86 translator (`xbt/`), the default backend.
+
 ## Release
 
 `release/winemu.exe` (with `vcruntime140.dll`) is self-contained: the x86 SLEIGH specs are built in.
@@ -34,7 +37,7 @@ Output: `emu/target/release/winemu.exe`.
 |---|---|
 | `winemu/` | Windows layer: PE loader, SEH, API handlers, fake network, report |
 | `xbt/` | Sandboxed x86-to-x86 binary translator (default CPU backend) |
-| `emu/` | Fork of [icicle-emu](https://github.com/icicle-emu/icicle-emu) (the crates winemu uses), `--cpu icicle` backend |
+| `emu/` | Heavily modified fork of [icicle-emu](https://github.com/icicle-emu/icicle-emu) (the crates winemu uses), `--cpu icicle` backend |
 | `ghidra/` | x86 SLEIGH specs from [Ghidra](https://github.com/NationalSecurityAgency/ghidra), embedded at build time |
 | `release/` | Prebuilt `winemu.exe` |
 
