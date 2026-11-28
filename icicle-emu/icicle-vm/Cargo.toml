@@ -1,0 +1,19 @@
+[package]
+name = "icicle-vm"
+version = "0.3.0"
+edition = "2024"
+
+[dependencies]
+icicle-cpu = { path = "../icicle-cpu" }
+icicle-linux = { path = "../icicle-linux" }
+icicle-jit = { path = "../icicle-jit" }
+anyhow = { workspace = true }
+pcode = { workspace = true }
+sleigh-runtime = { workspace = true }
+sleigh-compile = { workspace = true }
+target-lexicon = { workspace = true }
+tracing = { workspace = true }
+object = { workspace = true }
+serde = { workspace = true }
+ihex = "3.0.0"
+ron = "0.12.2"
